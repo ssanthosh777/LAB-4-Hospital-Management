@@ -1,7 +1,7 @@
 # LAB-4-Hospital-Management
-### karthick v
-### 212223040086
-### AIM:
+# NAME: SANTHOSH S
+# Reg.No: 212224100052
+# AIM:
 To develop the Hospital management System using Star UML tool.
 ### PROBLEM STATEMENT:
 It is very imporatant to maintain efficient software to handle information of a hospital.
